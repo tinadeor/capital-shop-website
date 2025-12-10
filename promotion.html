@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ⅤＩＢΞＷΞΛＲ | Promotions</title>
+
+  <!-- Bootstrap & Font Awesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9f9f9;
+    }
+
+    /* Navbar */
+    nav.navbar { background: #111; }
+    .navbar-brand { color: #fff !important; font-weight: bold; letter-spacing: 1px; }
+    .nav-link { color: #ddd !important; margin-right: 15px; text-transform: uppercase; font-size: 14px; }
+    .nav-link:hover { color: #fff !important; }
+
+    /* Hero */
+    .hero {
+      background: url('promo.jpg') center/cover no-repeat;
+      height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+      text-shadow: 2px 2px 5px #000;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+    /* Offers */
+    .offers-section {
+      padding: 80px 5%;
+    }
+    .offer-card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: 0.3s ease;
+    }
+    .offer-card:hover {
+      transform: translateY(-8px);
+    }
+    .offer-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .offer-content {
+      padding: 20px;
+    }
+    .offer-content h4 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .offer-content p {
+      color: #777;
+      font-size: 15px;
+    }
+    .btn-offer {
+      background: #111;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .btn-offer:hover {
+      background: #fe4c50;
+    }
+
+    /* Countdown */
+    .countdown {
+      text-align: center;
+      background: #111;
+      color: #fff;
+      padding: 60px 0;
+    }
+    .countdown h2 {
+      margin-bottom: 20px;
+      font-size: 32px;
+    }
+    .timer {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      font-size: 24px;
+    }
+    .timer div {
+      background: #fff;
+      color: #111;
+      padding: 15px 25px;
+      border-radius: 8px;
+      font-weight: 600;
+      min-width: 90px;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: #ccc;
+      padding: 40px 5%;
+      text-align: center;
+    }
+    footer a {
+      color: #fff;
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2rem; }
+      .timer { flex-wrap: wrap; gap: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid px-5">
+      <a class="navbar-brand" href="home.html">ⅤＩＢΞ<span style="color: #fe4c50;;">ＷΞΛＲ</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link active" href="promotion.html">Promotion</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Pages</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Exclusive Promotions & Deals</h1>
+    <p>Upgrade your wardrobe with our limited-time offers!</p>
+  </section>
+
+  <!-- Offer Section -->
+  <section class="offers-section container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="offer-card">
+          <img src="banner_1.jpg" alt="Summer Sale">
+          <div class="offer-content">
+            <h4>Summer Sale 50% OFF</h4>
+            <p>Grab your favorite styles at half price before they’re gone!</p>
+            <button class="btn-offer">Shop Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="offer-card">
+          <img src="banner_2.jpg" alt="Buy 1 Get 1">
+          <div class="offer-content">
+            <h4>Buy 1 Get 1 Free</h4>
+            <p>Exclusive offer on all T-shirts and tops this weekend only!</p>
+            <button class="btn-offer">Shop Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="offer-card">
+          <img src="banner_3.jpg" alt="New Arrivals">
+          <div class="offer-content">
+            <h4>New Arrivals 20% OFF</h4>
+            <p>Stay in trend with our newest designs and limited drops.</p>
+            <button class="btn-offer">Explore</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Countdown Timer -->
+  <section class="countdown">
+    <h2>Hurry Up! Offer Ends In</h2>
+    <div class="timer">
+      <div id="days">00</div>
+      <div id="hours">00</div>
+      <div id="minutes">00</div>
+      <div id="seconds">00</div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 ⅤＩＢΞＷΞΛＲ. All Rights Reserved.</p>
+    <p><a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Countdown Timer Script
+    const endDate = new Date("Oct 31, 2025 23:59:59").getTime();
+    const timer = setInterval(() => {
+      let now = new Date().getTime();
+      let distance = endDate - now;
+
+      let days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      let hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      $("#days").text(days);
+      $("#hours").text(hours);
+      $("#minutes").text(minutes);
+      $("#seconds").text(seconds);
+
+      if (distance < 0) {
+        clearInterval(timer);
+        $(".countdown").html("<h2>Offer Expired ⏰</h2>");
+      }
+    }, 1000);
+  </script>
+</body>
+</html>

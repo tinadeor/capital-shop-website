@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Vibewear</title>
+
+  <!-- ✅ Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ✅ Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f7f7f7;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #111;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: #fff;
+      letter-spacing: 2px;
+    }
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      margin: 0 10px;
+    }
+    .navbar-nav .nav-link.active {
+      color: #ff4c4c !important;
+    }
+
+    /* Hero */
+    .contact-hero {
+      background: url('sale.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 120px 20px;
+    }
+    .contact-hero h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+    }
+
+    /* Contact Form Section */
+    .contact-section {
+      padding: 80px 0;
+      background: #fff;
+    }
+    .contact-section h2 {
+      font-weight: 700;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+    .contact-form .form-control {
+      margin-bottom: 20px;
+      border-radius: 5px;
+    }
+    .contact-form button {
+      background: #ff4c4c;
+      color: #fff;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .contact-form button:hover {
+      background: #e03e3e;
+    }
+
+    /* Contact Info */
+    .contact-info {
+      margin-top: 50px;
+    }
+    .contact-info h5 {
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+    .contact-info p {
+      color: #555;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: #ccc;
+      padding: 40px 20px;
+      margin-top: 60px;
+    }
+    footer a {
+      color: #ff4c4c;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">ⅤＩＢΞ<span style="color: #fe4c50;;">ＷΞΛＲ</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="promotion.html">Promotion</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="contact-hero">
+    <h1>Contact Us</h1>
+    <p>We’re here to help. Get in touch with us anytime!</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <h2>Get in Touch</h2>
+      <div class="row">
+        <!-- Contact Form -->
+        <div class="col-lg-6">
+          <form class="contact-form">
+            <input type="text" class="form-control" placeholder="Your Name" required>
+            <input type="email" class="form-control" placeholder="Your Email" required>
+            <input type="text" class="form-control" placeholder="Subject" required>
+            <textarea class="form-control" rows="5" placeholder="Message" required></textarea>
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-lg-6 contact-info">
+          <h5>Our Store</h5>
+          <p>123 Vibewear Street, Fashion City, FC 45678</p>
+          <h5>Phone</h5>
+          <p>+91 98765 43210</p>
+          <h5>Email</h5>
+          <p>support@vibewear.com</p>
+          <h5>Follow Us</h5>
+          <p>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="row mt-5">
+        <div class="col">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d

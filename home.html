@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibewear</title>
+
+  <!-- ✅ Font Awesome (stable version) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- ✅ Bootstrap 5 CSS (match with JS version) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Owl Carousel -->
+  <link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/owl.carousel.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="super_container">
+
+    <!-- Header -->
+<header class="header trans_300">
+  <div class="main_nav_container">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12 text-right">
+
+          <!--  Logo -->
+          <div class="logo_container">
+            <a href="#">ⅤＩＢΞ<span>ＷΞΛＲ</span></a>
+          </div>
+
+          <!--  Navbar -->
+          <nav class="navbar navbar-expand-lg">
+            <!-- Toggler (hamburger) -->
+           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+    aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+            <!--  Collapsible Menu -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+              <ul class="navbar_menu navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                <li class="nav-item"><a class="nav-link" href="promotion.html">Promotion</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contacts</a></li>
+              </ul>
+
+              <ul class="navbar_user navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="promotion.html"><i class="fa fa-search"></i></a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html"><i class="fa fa-user"></i></a></li>
+                <li class="checkout nav-item">
+                  <a class="nav-link" href="shop.html"><i class="fa fa-shopping-cart"></i>
+                    <span id="checkout_items" class="checkout_items">0</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <!-- slider -->
+
+
+
+  <div class="main_slider" style="background-image: url(averie-woodard-4nulm-JUYFo-unsplash.jpg);">
+    <div class="container fill_hight">
+      <div class="row align-items-center fill_hight">
+        <div class="col">
+          <div class="main_slider_content">
+            <h6>Spring / Summer Collection 2021</h6>
+            <h1>Get up to <span>30% off</span> New Arrivals</h1>
+            <div class="red_button shop_now_button"><a href="#">Shop now</a></div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!--Banner-->
+
+  <div class="banner">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <div class="banner_item align-item-center"
+            style="background-image: url(look-studio-mbkjGYsz7TY-unsplash.jpg);">
+            <div class="banner_category">
+              <a href="#">Women's</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="banner_item align-item-center"
+            style="background-image: url(duong-ngan-Vv0K2HQ-_6E-unsplash.jpg);">
+            <div class="banner_category">
+              <a href="#">accessories</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="banner_item align-item-center"
+            style="background-image: url('glassesshop-6NstlMDYYC0-unsplash.jpg');">
+            <div class="banner_category">
+              <a href="#">men's</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--New Arrivals-->
+
+  <div class="new_arrivals">
+    <div class="container">
+      <div class="row">
+        <div class="col text-center">
+          <div class="section_title new_arrivals_title">
+            <h2>New Arrivals</h2>
+          </div>
+        </div>
+      </div>
+
+      <div class="row align-items-center">
+        <div class="col text-center">
+          <div class="new_arrivals_sorting">
+            <ul class="arrivals_grid_sorting clearfix button-group filters-button-group">
+              <li
+                class="grid_sorting_button button d-flex flex-column justify-content-center align-items-center active is-checked"
+                data-filter="*">
+                All
+              </li>
+              <li class="grid_sorting_button button d-flex flex-column justify-content-center align-items-center"
+                data-filter=".women">
+                Women's
+              </li>
+              <li class="grid_sorting_button button d-flex flex-column justify-content-center align-items-center"
+                data-filter=".accessories">
+                Accessories
+              </li>
+              <li class="grid_sorting_button button d-flex flex-column justify-content-center align-items-center"
+                data-filter=".men">
+                Men's
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+
+      <!--  Products Grid -->
+
+      <div class="row product-grid" data-isotope='{"itemSelector":".product-item","layoutMode":"fitRows"}'>
+        <!--product 1-->
+        <div class="col-md-3 col-sm-6 product-item men">
+          <div class="product discount product-filter">
+            <div class="product_image">
+              <img src="product_1.png" alt="shirt">
+            </div>
+            <div class="favorite favorite_left"></div>
+            <div class="product_bubble product_bubble_right product_bubble_red d-flex flex-column align-items-center">
+              <span>-₹20</span>
+            </div>
+
+            <div class="product_info">
+              <h6 class="product_name"><a href="#">Vibewear Classic Brown Hoodie</a></h6>
+              <div class="product_price">₹ 1499.00<span>₹ 1890.00</span></div>
+            </div>
+          </div>
+          <div class="red_button add_to_cart_button"><a href="shop.html">add to cart</a></div>
+        </div>
+
+        <!--product 2-->
+        <div class="col-md-3 col-sm-6 product-item women">
+          <div class="product product-filter">
+            <div class="product_image">
+              <img src="product_2.png" alt="shirt">
+            </div>
+            <div class="favorite"></div>
+            <div class="product_bubble product_bubble_right product_bubble_red d-flex flex-column align-items-center">
+              <span>New</span>
+            </div>
+
+            <div class="product_info">
+              <h6 class="product_name"><a href="#">Men's Solid Slim Fit Casual T-Shirt</a></h6>
+              <div class="product_price">₹ 1799.00<span>₹ 1990.00</span></div>
+            </div>
+          </div>
+          <div class="red_button add_to_cart_button"><a href="shop.html">add to cart</a></div>
+        </div>
+
+        <!--product 3-->
+        <div class="col-md-3 col-sm-6 product-item women">
+          <div class="product product-filter">
+            <div class="product_image">
+              <img src="product_3.png" alt="shirt">
+            </div>
+            <div class="favorite"></div>
+            <div class="product_info">
+              <h6 class="product_name"><a href="#">Vibewear Red Sweatshirt</a></h6>
+              <div class="product_price">₹ 899.00</div>
+            </div>
+          </div>
+          <div class="red_button add_to_cart_button"><a href="shop.html">add to cart</a></div>
+        </div>
+
+        <!--product 4-->
+        <div class="col-md-3 col-sm-6 product-item accessories">
+          <div class="product product-filter">
+            <div class="product_image">
+              <img src="product_4.png" alt="shirt">
+            </div>
+            <div class="favorite favorite_left"></div>
+            <div class="product_bubble product_bubble_right product_bubble_red d-flex flex-column align-items-center">
+              <span>Sale</span>
+            </div>
+
+            <div class="product_info">
+              <h6 class="product_name"><a href="#">Vibewear Gym Bag –
+                 for life on the move.</a></h6>
+              <div class="product_price">₹ 1999.00</div>
+            </div>
+          </div>
+          <div class="red_button add_to_cart_button"><a href="shop.html">add to cart</a></div>
+        </div>
+
+        <!--product 5-->
+        <div class="col-md-3 col-sm-6 product-item women men">
+          <div class="product product-filter">
+            <div class="product_image">
+              <img src="product_5.png" alt="shirt">
+            </div>
+            <div class="favorite"></div>
+            <div class="product_info">
+              <h6 class="product_name"><a href="#">Vibewear Sneakers –
+                 made to keep up with you.</a></h6>
+              <div class="product_price">₹ 1299.00</div>
+            </div>
+          </div>
+          <div class="red_button add_to_cart_button"><a href="shop.html">add to cart</a></div>
+        </div>
+
+        <!--product 6-->
+        <div class="col-md-3 col-sm-6 product-item accessories">
+          <div class="product discount product-filter">
+            <div class="product_image">
+              <img src="product_6.png" alt="shirt">
+            </div>
+            <div class="favorite favorite_left"></div>
+            <div class="product_bubble product_bubble_right product_bubble_red d-flex flex-column align-items-center">
+              <span>-₹20</span>
+            </div>
+
+            <div class="product_info">
+              <h6 class="product_name"><a href="#">Vibewear Aviators —
+                 classic never goes out of style</a></h6>
+              <div class="product_price">₹ 699.00<span>₹ 880.00</span></div>
+            </div>
+          </div>
+          <div class="red_button add_to_cart_button"><a href="shop.html">add to cart</a></div>
+        </div>
+
+        <!--product 7-->
+        <div class="col-md-3 col-sm-6 product-item women">
+          <div class="product product-filter">
+            <div class="product_image">
+              <img src="product_7.png" alt="shirt">
+            </div>
+            <div class="favorite"></div>
+            <div class="product_info">
+              <h6 class="product_name"><a href="#">Vibewear Sky Blue Sweatshirt —
+                 your new favorite layer</a></h6>
+              <div class="product_price">₹ 999.00</div>
+            </div>
+          </div>
+          <div class="red_button add_to_cart_button"><a href="shop.html">add to cart</a></div>
+        </div>
+
+        <!--product 8-->
+        <div class="col-md-3 col-sm-6 product-item accessories">
+          <div class="product product-filter">
+            <div class="product_image">
+              <img src="product_8.png" alt="shirt">
+            </div>
+            <div class="favorite"></div>
+            <div class="product_info">
+              <h6 class="product_name"><a href="#">Vibewear Handbag Your style,
+                 your statement, your bag</a></h6>
+              <div class="product_price">₹ 1259.00</div>
+            </div>
+          </div>
+          <div class="red_button add_to_cart_button"><a href="shop.html">add to cart</a></div>
+        </div>
+
+        <!--product 9-->
+        <div class="col-md-3 col-sm-6 product-item men">
+          <div class="product product-filter">
+            <div class="product_image">
+              <img src="product_9.png" alt="shirt">
+            </div>
+            <div class="favorite favorite_left"></div>
+            <div class="product_bubble product_bubble_right product_bubble_red d-flex flex-column align-items-center">
+              <span>Sale</span>
+            </div>
+
+            <div class="product_info">
+              <h6 class="product_name"><a href="#">Vibewear x Nike —
+                 comfort meets style.</a></h6>
+              <div class="product_price">₹ 2045.00</div>
+            </div>
+          </div>
+          <div class="red_button add_to_cart_button"><a href="shop.html">add to cart</a></div>
+        </div>
+
+        <!--product 10-->
+        <div class="col-md-3 col-sm-6 product-item men">
+          <div class="product product-filter">
+            <div class="product_image">
+              <img src="product_10.png" alt="shirt">
+            </div>
+            <div class="favorite"></div>
+            <div class="product_info">
+              <h6 class="product_name"><a href="#">Vibewear Boys T-Shirt —
+                 built for play, made for smiles</a></h6>
+              <div class="product_price">₹ 1030.00</div>
+            </div>
+          </div>
+          <div class="red_button add_to_cart_button"><a href="shop.html">add to cart</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--end new arrivals-->
+
+  <!-- Deal of the week -->
+  <div class="deal_ofthe_week">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- Image Column -->
+        <div class="col-lg-6">
+          <div class="deal_ofthe_week_img">
+            <img src="deal_ofthe_week.png" alt="deal">
+          </div>
+        </div>
+
+        <!-- Content Column -->
+        <div class="col-lg-6 text-right deal_ofthe_week_col">
+          <div class="deal_ofthe_week_content d-flex flex-column align-items-center float-right">
+
+            <div class="section_title">
+              <h2>Deal of the Week</h2>
+            </div>
+
+            <!-- Timer -->
+            <ul class="timer">
+              <li class="d-inline-flex flex-column justify-content-center align-items-center">
+                <div id="days" class="timer_num">03</div>
+                <div class="timer_unit">Days</div>
+              </li>
+
+              <li class="d-inline-flex flex-column justify-content-center align-items-center">
+                <div id="hours" class="timer_num">15</div>
+                <div class="timer_unit">Hours</div>
+              </li>
+
+              <li class="d-inline-flex flex-column justify-content-center align-items-center">
+                <div id="minutes" class="timer_num">45</div>
+                <div class="timer_unit">Mins</div>
+              </li>
+
+              <li class="d-inline-flex flex-column justify-content-center align-items-center">
+                <div id="seconds" class="timer_num">23</div>
+                <div class="timer_unit">Sec</div>
+              </li>
+            </ul>
+
+            <!-- Button -->
+            <div class="red_button deal_ofthe_week_button">
+              <a href="shop.html">Shop Now</a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Best Sellers -->
+  <div class="best_sellers">
+    <div class="container">
+      <div class="row">
+        <div class="col text-center">
+          <div class="section_title new_arrivals_title">
+            <h2 class="text-underline">Best Sellers</h2>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider -->
+      <div class="slider-wrapper">
+        <button class="slide-btn left">&#10094;</button>
+        <div class="product_slider">
+
+          <!-- slide 1 -->
+          <div class="product-item">
+            <div class="product">
+              <div class="product_image">
+                <img src="product_1.png" alt="shirt">
+              </div>
+              <div class="product_info">
+                <h6 class="product_name"><a href="#">Men's Slim Fit Casual Shirt</a></h6>
+                <div class="product_price">₹520.00 <span>₹590</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- slide 2 -->
+          <div class="product-item">
+            <div class="product">
+              <div class="product_image">
+                <img src="product_2.png" alt="shirt">
+              </div>
+              <div class="product_info">
+                <h6 class="product_name"><a href="#">Women's Casual Shirt</a></h6>
+                <div class="product_price">₹610.00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- slide 3 -->
+          <div class="product-item">
+            <div class="product">
+              <div class="product_image">
+                <img src="product_3.png" alt="shirt">
+              </div>
+              <div class="product_info">
+                <h6 class="product_name"><a href="#">Women's Solid Shirt</a></h6>
+                <div class="product_price">₹450.00</div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- slide 4-->
+          <div class="product-item">
+            <div class="product">
+              <div class="product_image">
+                <img src="product_4.png" alt="shirt">
+              </div>
+              <div class="product_info">
+                <h6 class="product_name"><a href="#">Women's Solid Shirt</a></h6>
+                <div class="product_price">₹410.00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- slide 5 -->
+          <div class="product-item">
+            <div class="product">
+              <div class="product_image">
+                <img src="product_5.png" alt="shirt">
+              </div>
+              <div class="product_info">
+                <h6 class="product_name"><a href="#">Women's Solid Shirt</a></h6>
+                <div class="product_price">₹180.00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- slide 6 -->
+          <div class="product-item">
+            <div class="product">
+              <div class="product_image">
+                <img src="product_6.png" alt="shirt">
+              </div>
+              <div class="product_info">
+                <h6 class="product_name"><a href="#">Women's Solid Shirt</a></h6>
+                <div class="product_price">₹520.00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- slide 7 -->
+          <div class="product-item">
+            <div class="product">
+              <div class="product_image">
+                <img src="product_7.png" alt="shirt">
+              </div>
+              <div class="product_info">
+                <h6 class="product_name"><a href="#">Women's Solid Shirt</a></h6>
+                <div class="product_price">₹610.00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- slide 8 -->
+          <div class="product-item">
+            <div class="product">
+              <div class="product_image">
+                <img src="product_8.png" alt="shirt">
+              </div>
+              <div class="product_info">
+                <h6 class="product_name"><a href="#">Women's Solid Shirt</a></h6>
+                <div class="product_price">₹120.00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- slide 9 -->
+          <div class="product-item">
+            <div class="product">
+              <div class="product_image">
+                <img src="product_9.png" alt="shirt">
+              </div>
+              <div class="product_info">
+                <h6 class="product_name"><a href="#">Women's Solid Shirt</a></h6>
+                <div class="product_price">₹410.00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- slide 10-->
+          <div class="product-item">
+            <div class="product">
+              <div class="product_image">
+                <img src="product_10.png" alt="shirt">
+              </div>
+              <div class="product_info">
+                <h6 class="product_name"><a href="#">Women's Solid Shirt</a></h6>
+                <div class="product_price">₹180.00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="slide-btn right">&#10095;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- end product slider -->
+  <!-- benefits section -->
+
+  <div class="benefits">
+    <div class="container">
+      <div class="row benefits_row">
+        <div class="col-lg-3 benefit_col">
+          <div class="benefit_item d-flex flex-row align-items-center">
+            <div class="benefit_icon"><i class="fa fa-truck" aria-hidden="true"></i></div>
+            <div class="benefit_content">
+              <h6>free shipping</h6>
+              <p>Suffered Alteration in Some Form</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 benefit_col">
+          <div class="benefit_item d-flex flex-row align-items-center">
+            <div class="benefit_icon"><i class="fa-solid fa-money-bill" aria-hidden="true"></i></div>
+            <div class="benefit_content">
+              <h6>cash on delivery</h6>
+              <p>The Internet Tend To Repeat</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 benefit_col">
+          <div class="benefit_item d-flex flex-row align-items-center">
+            <div class="benefit_icon"><i class="fa fa-undo" aria-hidden="true"></i></div>
+            <div class="benefit_content">
+              <h6>45 days return</h6>
+              <p>Making it Look Like Readable</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 benefit_col">
+          <div class="benefit_item d-flex flex-row align-items-center">
+            <div class="benefit_icon"><i class="fa fa-clock" aria-hidden="true"></i></div>
+            <div class="benefit_content">
+              <h6>opening all week</h6>
+              <p>8AM - 9PM</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Blogs -->
+
+  <div class="blogs">
+    <div class="container">
+      <div class="row">
+        <div class="col text-center">
+          <div class="section_title">
+            <h2>Latest Blogs</h2>
+          </div>
+        </div>
+      </div>
+
+      <div class="row blogs_container">
+
+        <!-- Blog 1 -->
+        <div class="col-lg-4 blog_item_col">
+          <div class="blog_item">
+            <div class="blog_background" style="background-image: url('blog_1.jpg')">
+              <div class="blog_content d-flex flex-column align-items-center justify-content-center text-center">
+                <h4 class="blog-title">Here are trends I see coming this fall</h4>
+                <span class="blog_meta">by admin | Nov 01, 2025</span>
+                <a class="blog_more" href="blog.html">Read more</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog 2 -->
+        <div class="col-lg-4 blog_item_col">
+          <div class="blog_item">
+            <div class="blog_background" style="background-image: url('blog_2.jpg')">
+              <div class="blog_content d-flex flex-column align-items-center justify-content-center text-center">
+                <h4 class="blog-title">Here are trends I see coming this fall</h4>
+                <span class="blog_meta">by admin | Nov 01, 2025</span>
+                <a class="blog_more" href="blog.html">Read more</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog 3 -->
+        <div class="col-lg-4 blog_item_col">
+          <div class="blog_item">
+            <div class="blog_background" style="background-image: url('blog_3.jpg')">
+              <div class="blog_content d-flex flex-column align-items-center justify-content-center text-center">
+                <h4 class="blog-title">Here are trends I see coming this fall</h4>
+                <span class="blog_meta">by admin | Nov 01, 2025</span>
+                <a class="blog_more" href="blog.html">Read more</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!-- Newsletter -->
+
+  <div class="newsletter">
+    <div class="container">
+      <div class="row">
+
+        <!-- Left Column -->
+        <div class="col-lg-6">
+          <div
+            class="newsletter_text d-flex flex-column justify-content-center align-items-lg-start align-items-md-center text-center">
+            <h4>Newsletter</h4>
+            <p>Subscribe to our Newsletter and get 20% off your first purchase</p>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="col-lg-6">
+          <form action="#">
+            <div
+              class="newsletter_form d-flex flex-md-row flex-column flex-xs-column align-items-center justify-content-lg-end justify-content-center">
+              <input id="newsletter_email" type="email" placeholder="Your Email" required="required"
+                data-error="Valid email is required.">
+                <br>
+              <button id="newsletter_submit" type="submit" class="newsletter_submit_btn trans_300" value="submit">
+                Subscribe
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- footer -->
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+
+        <!-- Left Side: Footer Nav -->
+        <div class="col-lg-6">
+          <div
+            class="footer_nav_container d-flex flex-sm-row flex-column align-item-center justify-content-lg-start justify-content-center text-center">
+            <ul class="footer_nav">
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="about.html">FAQs</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right Side: Social Icons -->
+        <div class="col-lg-6">
+          <div class="footer_social d-flex flex-row align-items-center justify-content-lg-end justify-content-center">
+            <ul>
+              <li><a href="#"><i class="fab fa-facebook" aria-hidden="true"></i></a></li>
+              <li><a href="#"><i class="fab fa-twitter" aria-hidden="true"></i></a></li>
+              <li><a href="#"><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li><a href="#"><i class="fab fa-skype" aria-hidden="true"></i></a></li>
+              <li><a href="#"><i class="fab fa-pinterest" aria-hidden="true"></i></a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="footer_nav-container">
+            <div class="cr">© 2025 Vibewear. All Rights Reserved.<i class="fas fa-heart" aria-hidden="true"></i><a
+                href="contact.html">
+                shop-now with © 2025 Vibewear.
+              </a></div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  </div>
+
+
+
+
+
+
+
+  <!-- js css -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- Owl Carousel JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+  <!-- Isotope -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="custom.js"></script>
+
+
+
+</body>
+
+</html>

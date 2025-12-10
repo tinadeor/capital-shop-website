@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog | Vibewear</title>
+
+  <!-- ✅ Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- ✅ Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f7f7f7;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #111;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: #fff;
+      letter-spacing: 2px;
+    }
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      margin: 0 10px;
+    }
+
+    /* Hero Section */
+    .blog-hero {
+      background: url('about.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .blog-hero h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+    }
+    .blog-hero p {
+      font-size: 1.1rem;
+      margin-top: 10px;
+    }
+
+    /* Blog Section */
+    .blog-section {
+      padding: 80px 0;
+      background: #fff;
+    }
+    .blog-card {
+      background: #f8f8f8;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: 0.3s;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .blog-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+    .blog-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .blog-content {
+      padding: 20px;
+      text-align: left;
+    }
+    .blog-content h5 {
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #111;
+    }
+    .blog-content p {
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .read-more {
+      color: #ff4c4c;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .read-more:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: #ccc;
+      padding: 40px 20px;
+      margin-top: 60px;
+    }
+    footer a {
+      color: #ff4c4c;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .blog-hero h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!--Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">ⅤＩＢΞ<span style="color: #fe4c50;;">ＷΞΛＲ</span></a>
+      <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+        <span><i class="fa fa-bars"></i></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="promotion.html">Promotion</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="blog-hero">
+    <h1>Vibewear Blog</h1>
+    <p>Your daily dose of fashion, creativity & culture.</p>
+  </section>
+
+  <!-- Blog Section -->
+  <section class="blog-section">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Blog Post 1 -->
+        <div class="col-md-4">
+          <div class="blog-card">
+            <img src="blog_1.jpg" alt="Blog 1">
+            <div class="blog-content">
+              <h5>Top 5 Streetwear Trends of 2025</h5>
+              <p>Discover the latest fashion movements redefining urban style this year — from oversized fits to bold graphics.</p>
+              <a href="#" class="read-more">Read More <i class="fa fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog Post 2 -->
+        <div class="col-md-4">
+          <div class="blog-card">
+            <img src="blog_2.jpg" alt="Blog 2">
+            <div class="blog-content">
+              <h5>Behind the Scenes: Vibewear Design Studio</h5>
+              <p>Go inside our creative process where every design begins with passion, sketches, and bold ideas.</p>
+              <a href="#" class="read-more">Read More <i class="fa fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog Post 3 -->
+        <div class="col-md-4">
+          <div class="blog-card">
+            <img src="blog_3.jpg" alt="Blog 3">
+            <div class="blog-content">
+              <h5>How to Style Your Vibewear</h5>
+              <p>Mix and match effortlessly. Here’s how you can create killer outfits using your favorite Vibewear essentials.</p>
+              <a href="#" class="read-more">Read More <i class="fa fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <p>&copy; 2025 ⅤＩＢΞＷΞΛＲ. All Rights Reserved.</p>
+    <p>Follow us on
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
